@@ -4,9 +4,9 @@ I'm an ML Engineer Intern / Junior ML Engineer candidate focused on building end
 
 ### Tech stack
 
-**ML:** scikit-learn, CatBoost, LightGBM, PyTorch
-**Data:** Python, SQL, PostgreSQL, pandas, NumPy
-**Engineering:** FastAPI, Docker, Pydantic, pytest, Git
+- **ML:** scikit-learn, CatBoost, LightGBM, PyTorch
+- **Data:** Python, SQL, PostgreSQL, pandas, NumPy
+- **Engineering:** FastAPI, Docker, Pydantic, pytest, Git
 
 ### Featured projects
 
